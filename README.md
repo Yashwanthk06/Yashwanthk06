@@ -1,5 +1,13 @@
 # 💫 About Me:
-Currently pursuing a B.Tech in Artificial Intelligence & Machine Learning at Dayananda Sagar College of Engineering, with a focus on enhancing technical and professional skills. Gaining hands-on experience in Python, Canva, content writing, and digital tools to explore freelancing opportunities and remote work.  <br><br>Served as a Campus Ambassador at UNLOX®, contributing to outreach initiatives, fostering student engagement, and promoting awareness of student-focused programs. Motivated to apply growing technical and creative skills to real-world challenges and professional development.
+I'm a Computer Science Engineering student passionate about building innovative, scalable and impactful technology solutions.
+
+My interests span Software Engineering, Artificial Intelligence, Full-Stack Development and emerging technologies. I enjoy transforming real-world problems into practical solutions through programming, research and experimentation.
+
+Through hackathons, technical projects and collaborative development, I continuously strengthen my problem-solving, system design and software development skills. I am also a research paper co-author, with an interest in exploring technology beyond conventional academic learning.
+
+I believe in continuous learning, meaningful innovation and building technology that makes a difference.
+
+Currently exploring internship opportunities, open-source collaborations and challenging projects that allow me to grow as a software engineer and contribute to impactful solutions.
 
 
 ## 🌐 Socials:
