@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Computer Science Engineering student passionate about building innovative, scalable and impactful technology solutions.
+I'm a Computer Science Engineering(AIML) student passionate about building innovative, scalable and impactful technology solutions.
 
 My interests span Software Engineering, Artificial Intelligence, Full-Stack Development and emerging technologies. I enjoy transforming real-world problems into practical solutions through programming, research and experimentation.
 
